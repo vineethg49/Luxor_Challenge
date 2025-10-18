@@ -1,0 +1,4 @@
+{
+    "peers": ["localhost:8001", "localhost:8002"]
+  }
+  

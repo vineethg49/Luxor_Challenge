@@ -1,0 +1,8 @@
+# I created a PeerNetwork resource with 3 replicas and 15s ping interval
+apiVersion: example.com/v1
+kind: PeerNetwork
+metadata:
+  name: my-network
+spec:
+  replicas: 3
+  pingInterval: 15
